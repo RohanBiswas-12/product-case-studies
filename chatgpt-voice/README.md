@@ -7,3 +7,7 @@ Mapped the voice interaction from activation through response and continuation i
 
 ## Files
 - Add the project’s wireframes, user flow, and presentation here.
+
+## Wireframes
+
+[View the ChatGPT Voice wireframes](https://hey-chat-ui.lovable.app)
