@@ -8,13 +8,6 @@ Urban Company lacks a customer-centric way to help users identify, plan and mana
 ## Objective
 Increase repeat bookings within 90 days by helping customers identify, plan and manage their household service needs through personalised service recommendations, maintenance reminders and simplified service discovery.
 
-## Approach
-Reviewed customer responses to identify barriers to repeat booking, summarized the key themes, and developed product opportunities. The findings are directional and limited by the survey sample.
-
-## Files
-- Add the survey analysis, supporting charts, and recommendations here.
-- Share only data you have permission to publish, with personal details removed.
-
 ## Wireframes
 
 [View the Urban Company wireframes](https://lilac-net-28500617.figma.site/)
