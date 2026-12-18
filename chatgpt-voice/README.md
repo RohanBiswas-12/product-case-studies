@@ -1,12 +1,12 @@
 # ChatGPT Voice Experience
 
-A product concept for making ChatGPT Voice easier to discover and use hands-free, including from a phone’s lock screen.
+## Problem Statement:
 
-## Approach
-Mapped the voice interaction from activation through response and continuation in the ChatGPT app. Explored hands-free activation, Whisper Mode for quiet settings, noise cancellation, and clearer microphone visibility.
+Indian ChatGPT mobile users underutilise voice input due to potential discoverability issues, lack of awareness, privacy concerns and existing typing habits, limiting the accessibility and convenience of interacting with ChatGPT on mobile.
 
-## Files
-- Add the project’s wireframes, user flow, and presentation here.
+## Objective:
+
+Increase voice input adoption and usage among Indian ChatGPT mobile users by identifying user barriers and improving voice discoverability, accessibility and overall user experience.
 
 ## Wireframes
 
