@@ -1,11 +1,11 @@
 # Increase Urban Company Repeat Booking Within 90 Days
 
-# Problem Statement
+## Problem Statement
 Customers who have completed an Urban Company service often struggle to identify when they need their next home service, which service provider to choose, and how to manage recurring household maintenance. As a result, they frequently rely on local providers, recommendations from neighbours, or postpone services instead of returning to Urban Company.
 
 Urban Company lacks a customer-centric way to help users identify, plan and manage their home-service needs after a completed booking, leading to missed repeat-booking opportunities.
 
-# Objective
+## Objective
 Increase repeat bookings within 90 days by helping customers identify, plan and manage their household service needs through personalised service recommendations, maintenance reminders and simplified service discovery.
 
 ## Approach
